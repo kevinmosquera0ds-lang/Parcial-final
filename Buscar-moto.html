@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Moto</title>
+    <link rel="stylesheet" href="Buscar-moto.css">
+    <script src="Buscar-moto.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Buscar Moto</h1>
+        <h2>Elige una marca para continuar</h2>
+    </header>
+
+    <main>
+        <!--seleccion de marca-->
+        <section class="selector">
+            <h3>Marcas Disponibles</h3>
+            <div class="marcas">
+                <button type ="button" class="boton-marca"
+                data-marca="yamaha"
+                data-url="https://www.yamaha-motor.eu/es/es/motorcycles/">Yamaha</button>
+
+                 <button type ="button" class="boton-marca"
+                data-marca="Honda-motos"
+                data-url="https://motos.honda.com.co/">Honda</button>
+
+                 <button type ="button" class="boton-marca"
+                data-marca="Suzuki"
+                data-url="https://www.suzuki.com.co/">Suzuki</button>
+
+            </div>
+
+            <p id="mensaje" class="mensaje"> </p>
+
+        </section>
+    </main>
+    <button type="button" id="boton-volver" class="boton"> volver al catalogo </button>
+    
+</body>
+</html>

@@ -1,0 +1,120 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1656231735353-fe0d3d182aaf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    color: white;
+}
+
+header h1 {
+    color: rgb(230, 166, 29);
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px black;
+}
+
+header h2 {
+    color: white;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 3px black;
+}
+
+section {
+    background-color: rgba(255, 255, 255, 0.85);
+    width: 500px;
+    max-width: 90%;
+    margin: 20px 0;
+    padding: 20px;
+    border: 3px solid navy;
+    border-radius: 10px;
+}
+
+section h3 {
+    color: navy;
+    margin-top: 0;
+}
+
+a {
+    color: navy;
+    text-decoration: none;
+}
+
+/* ---------- Botones de marca ---------- */
+.marcas {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.boton-marca {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 20px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: white;
+    color: navy;
+    border: 2px solid navy;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.boton-marca:hover {
+    background-color: navy;
+    color: rgb(230, 166, 29);
+}
+
+/* mensaje del js */
+.mensaje {
+    min-height: 1.2em;
+    margin: 15px 0 0;
+    color: navy;
+    font-weight: bold;
+}
+
+/* ---------- Botón volver ---------- */
+.boton {
+    display: block;
+    margin: 10px 0 20px;
+    padding: 12px 24px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: navy;
+    border: 3px solid navy;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: rgb(230, 166, 29);
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        background-attachment: scroll;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .boton {
+        width: 90%;
+    }
+}
